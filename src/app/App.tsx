@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { Loader2, Github, Linkedin } from 'lucide-react';
-import profileImage from 'figma:asset/62b169333bf14ac2cfab300d519acf4ef025ebc4.png';
+const profileImage = '/images/profile.jpg';
 
 export default function App() {
   const [isLoaded, setIsLoaded] = useState(false);
